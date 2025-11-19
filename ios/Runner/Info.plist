@@ -45,5 +45,9 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>家具を配置するためにカメラで部屋を撮影します。</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>家具を配置するためにライブラリから部屋の写真を選択します。</string>
 </dict>
 </plist>
